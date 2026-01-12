@@ -1,0 +1,3256 @@
+{
+  "format": "neuronotion_glasser_lookup",
+  "version": "1.0",
+  "num_regions": 361,
+  "regions": {
+    "1": {
+      "name": "V1",
+      "color": [
+        255,
+        0,
+        0
+      ],
+      "description": "Primary Visual Cortex"
+    },
+    "2": {
+      "name": "V2",
+      "color": [
+        240,
+        20,
+        20
+      ],
+      "description": "Secondary Visual Cortex"
+    },
+    "3": {
+      "name": "V3",
+      "color": [
+        220,
+        40,
+        40
+      ],
+      "description": "Third Visual Cortex"
+    },
+    "4": {
+      "name": "V4",
+      "color": [
+        200,
+        60,
+        60
+      ],
+      "description": "Fourth Visual Cortex"
+    },
+    "24": {
+      "name": "A1",
+      "color": [
+        0,
+        255,
+        0
+      ],
+      "description": "Primary Auditory Cortex"
+    },
+    "25": {
+      "name": "A4",
+      "color": [
+        20,
+        240,
+        20
+      ],
+      "description": "Auditory 4 Complex"
+    },
+    "8": {
+      "name": "4",
+      "color": [
+        0,
+        0,
+        255
+      ],
+      "description": "Primary Motor Cortex (M1)"
+    },
+    "55": {
+      "name": "6a",
+      "color": [
+        40,
+        40,
+        255
+      ],
+      "description": "Premotor A"
+    },
+    "56": {
+      "name": "6d",
+      "color": [
+        60,
+        60,
+        255
+      ],
+      "description": "Premotor D"
+    },
+    "51": {
+      "name": "1",
+      "color": [
+        255,
+        255,
+        0
+      ],
+      "description": "Primary Somatosensory (S1)"
+    },
+    "52": {
+      "name": "2",
+      "color": [
+        240,
+        240,
+        20
+      ],
+      "description": "Secondary Somatosensory"
+    },
+    "53": {
+      "name": "3a",
+      "color": [
+        220,
+        220,
+        40
+      ],
+      "description": "Somatosensory 3a"
+    },
+    "54": {
+      "name": "3b",
+      "color": [
+        200,
+        200,
+        60
+      ],
+      "description": "Somatosensory 3b"
+    },
+    "74": {
+      "name": "44",
+      "color": [
+        255,
+        0,
+        255
+      ],
+      "description": "Broca's Area (Pars Opercularis)"
+    },
+    "75": {
+      "name": "45",
+      "color": [
+        240,
+        20,
+        240
+      ],
+      "description": "Broca's Area (Pars Triangularis)"
+    },
+    "132": {
+      "name": "STSdp",
+      "color": [
+        200,
+        50,
+        200
+      ],
+      "description": "Superior Temporal Sulcus (posterior)"
+    },
+    "85": {
+      "name": "8Av",
+      "color": [
+        0,
+        255,
+        255
+      ],
+      "description": "Frontal Eye Field"
+    },
+    "86": {
+      "name": "8Ad",
+      "color": [
+        20,
+        240,
+        240
+      ],
+      "description": "Dorsal Frontal Eye Field"
+    },
+    "87": {
+      "name": "8BL",
+      "color": [
+        40,
+        220,
+        220
+      ],
+      "description": "Lateral Area 8B"
+    },
+    "88": {
+      "name": "8C",
+      "color": [
+        60,
+        200,
+        200
+      ],
+      "description": "Area 8C"
+    },
+    "89": {
+      "name": "9m",
+      "color": [
+        80,
+        180,
+        180
+      ],
+      "description": "Medial Area 9"
+    },
+    "90": {
+      "name": "9p",
+      "color": [
+        100,
+        160,
+        160
+      ],
+      "description": "Polar Area 9"
+    },
+    "91": {
+      "name": "9a",
+      "color": [
+        120,
+        140,
+        140
+      ],
+      "description": "Anterior Area 9"
+    },
+    "0": {
+      "name": "Background",
+      "color": [
+        50,
+        50,
+        50
+      ],
+      "description": "Unlabeled/Background"
+    },
+    "5": {
+      "name": "Left V3",
+      "color": [
+        235,
+        50,
+        151
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 5"
+    },
+    "6": {
+      "name": "Left V4",
+      "color": [
+        60,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 6"
+    },
+    "7": {
+      "name": "Left V8",
+      "color": [
+        50,
+        50,
+        238
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 7"
+    },
+    "9": {
+      "name": "Left 3b",
+      "color": [
+        50,
+        230,
+        167
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 9"
+    },
+    "10": {
+      "name": "Left FEF",
+      "color": [
+        253,
+        50,
+        231
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 10"
+    },
+    "11": {
+      "name": "Left PEF",
+      "color": [
+        171,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 11"
+    },
+    "12": {
+      "name": "Left 55b",
+      "color": [
+        50,
+        103,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 12"
+    },
+    "13": {
+      "name": "Left V3A",
+      "color": [
+        226,
+        50,
+        73
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 13"
+    },
+    "14": {
+      "name": "Left RSC",
+      "color": [
+        50,
+        239,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 14"
+    },
+    "15": {
+      "name": "Left POS2",
+      "color": [
+        90,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 15"
+    },
+    "16": {
+      "name": "Left V7",
+      "color": [
+        248,
+        189,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 16"
+    },
+    "17": {
+      "name": "Left IPS1",
+      "color": [
+        50,
+        255,
+        214
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 17"
+    },
+    "18": {
+      "name": "Left FFC",
+      "color": [
+        255,
+        50,
+        192
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 18"
+    },
+    "19": {
+      "name": "Left V3B",
+      "color": [
+        90,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 19"
+    },
+    "20": {
+      "name": "Left LO1",
+      "color": [
+        50,
+        50,
+        227
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 20"
+    },
+    "21": {
+      "name": "Left LO2",
+      "color": [
+        255,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 21"
+    },
+    "22": {
+      "name": "Left PIT",
+      "color": [
+        50,
+        234,
+        128
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 22"
+    },
+    "23": {
+      "name": "Left MT",
+      "color": [
+        153,
+        50,
+        237
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 23"
+    },
+    "26": {
+      "name": "Left SFL",
+      "color": [
+        249,
+        50,
+        76
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 26"
+    },
+    "27": {
+      "name": "Left PCV",
+      "color": [
+        50,
+        236,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 27"
+    },
+    "28": {
+      "name": "Left STV",
+      "color": [
+        50,
+        50,
+        235
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 28"
+    },
+    "29": {
+      "name": "Left 7Pm",
+      "color": [
+        240,
+        93,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 29"
+    },
+    "30": {
+      "name": "Left 7m",
+      "color": [
+        50,
+        230,
+        177
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 30"
+    },
+    "31": {
+      "name": "Left POS1",
+      "color": [
+        255,
+        50,
+        240
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 31"
+    },
+    "32": {
+      "name": "Left 23d",
+      "color": [
+        139,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 32"
+    },
+    "33": {
+      "name": "Left v23ab",
+      "color": [
+        50,
+        83,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 33"
+    },
+    "34": {
+      "name": "Left d23ab",
+      "color": [
+        255,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 34"
+    },
+    "35": {
+      "name": "Left 31pv",
+      "color": [
+        50,
+        225,
+        61
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 35"
+    },
+    "36": {
+      "name": "Left 5m",
+      "color": [
+        115,
+        50,
+        242
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 36"
+    },
+    "37": {
+      "name": "Left 5mv",
+      "color": [
+        229,
+        219,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 37"
+    },
+    "38": {
+      "name": "Left 23c",
+      "color": [
+        50,
+        219,
+        239
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 38"
+    },
+    "39": {
+      "name": "Left 5L",
+      "color": [
+        228,
+        50,
+        135
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 39"
+    },
+    "40": {
+      "name": "Left 24dd",
+      "color": [
+        70,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 40"
+    },
+    "41": {
+      "name": "Left 24dv",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 41"
+    },
+    "42": {
+      "name": "Left 7AL",
+      "color": [
+        255,
+        55,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 42"
+    },
+    "43": {
+      "name": "Left SCEF",
+      "color": [
+        50,
+        230,
+        128
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 43"
+    },
+    "44": {
+      "name": "Left 6ma",
+      "color": [
+        226,
+        50,
+        254
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 44"
+    },
+    "45": {
+      "name": "Left 7Am",
+      "color": [
+        212,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 45"
+    },
+    "46": {
+      "name": "Left 7PL",
+      "color": [
+        50,
+        163,
+        239
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 46"
+    },
+    "47": {
+      "name": "Left 7PC",
+      "color": [
+        252,
+        50,
+        67
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 47"
+    },
+    "48": {
+      "name": "Left LIPv",
+      "color": [
+        50,
+        235,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 48"
+    },
+    "49": {
+      "name": "Left VIP",
+      "color": [
+        69,
+        50,
+        230
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 49"
+    },
+    "50": {
+      "name": "Left MIP",
+      "color": [
+        228,
+        158,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 50"
+    },
+    "57": {
+      "name": "Left p24pr",
+      "color": [
+        155,
+        50,
+        243
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 57"
+    },
+    "58": {
+      "name": "Left 33pr",
+      "color": [
+        250,
+        233,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 58"
+    },
+    "59": {
+      "name": "Left a24pr",
+      "color": [
+        50,
+        179,
+        254
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 59"
+    },
+    "60": {
+      "name": "Left p32pr",
+      "color": [
+        228,
+        50,
+        123
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 60"
+    },
+    "61": {
+      "name": "Left a24",
+      "color": [
+        76,
+        245,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 61"
+    },
+    "62": {
+      "name": "Left d32",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 62"
+    },
+    "63": {
+      "name": "Left 8BM",
+      "color": [
+        255,
+        87,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 63"
+    },
+    "64": {
+      "name": "Left p32",
+      "color": [
+        50,
+        255,
+        201
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 64"
+    },
+    "65": {
+      "name": "Left 10r",
+      "color": [
+        226,
+        50,
+        253
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 65"
+    },
+    "66": {
+      "name": "Left 47m",
+      "color": [
+        206,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 66"
+    },
+    "67": {
+      "name": "Left 8Av",
+      "color": [
+        50,
+        109,
+        252
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 67"
+    },
+    "68": {
+      "name": "Left 8Ad",
+      "color": [
+        249,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 68"
+    },
+    "69": {
+      "name": "Left 9m",
+      "color": [
+        50,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 69"
+    },
+    "70": {
+      "name": "Left 8BL",
+      "color": [
+        129,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 70"
+    },
+    "71": {
+      "name": "Left 9p",
+      "color": [
+        255,
+        203,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 71"
+    },
+    "72": {
+      "name": "Left 10d",
+      "color": [
+        50,
+        255,
+        239
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 72"
+    },
+    "73": {
+      "name": "Left 8C",
+      "color": [
+        255,
+        50,
+        174
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 73"
+    },
+    "76": {
+      "name": "Left 47l",
+      "color": [
+        236,
+        51,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 76"
+    },
+    "77": {
+      "name": "Left a47r",
+      "color": [
+        50,
+        255,
+        114
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 77"
+    },
+    "78": {
+      "name": "Left 6r",
+      "color": [
+        205,
+        50,
+        227
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 78"
+    },
+    "79": {
+      "name": "Left IFJa",
+      "color": [
+        221,
+        253,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 79"
+    },
+    "80": {
+      "name": "Left IFJp",
+      "color": [
+        50,
+        181,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 80"
+    },
+    "81": {
+      "name": "Left IFSp",
+      "color": [
+        255,
+        50,
+        71
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 81"
+    },
+    "82": {
+      "name": "Left IFSa",
+      "color": [
+        50,
+        251,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 82"
+    },
+    "83": {
+      "name": "Left p9-46v",
+      "color": [
+        50,
+        50,
+        230
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 83"
+    },
+    "84": {
+      "name": "Left 46",
+      "color": [
+        248,
+        116,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 84"
+    },
+    "92": {
+      "name": "Left 13l",
+      "color": [
+        255,
+        226,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 92"
+    },
+    "93": {
+      "name": "Left OFC",
+      "color": [
+        50,
+        226,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 93"
+    },
+    "94": {
+      "name": "Left 47s",
+      "color": [
+        255,
+        50,
+        123
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 94"
+    },
+    "95": {
+      "name": "Left LIPd",
+      "color": [
+        57,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 95"
+    },
+    "96": {
+      "name": "Left 6a",
+      "color": [
+        50,
+        50,
+        239
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 96"
+    },
+    "97": {
+      "name": "Left i6-8",
+      "color": [
+        255,
+        62,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 97"
+    },
+    "98": {
+      "name": "Left s6-8",
+      "color": [
+        50,
+        255,
+        159
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 98"
+    },
+    "99": {
+      "name": "Left 43",
+      "color": [
+        202,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 99"
+    },
+    "100": {
+      "name": "Left OP4",
+      "color": [
+        214,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 100"
+    },
+    "101": {
+      "name": "Left OP1",
+      "color": [
+        50,
+        150,
+        238
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 101"
+    },
+    "102": {
+      "name": "Left OP2-3",
+      "color": [
+        255,
+        50,
+        52
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 102"
+    },
+    "103": {
+      "name": "Left 52",
+      "color": [
+        50,
+        247,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 103"
+    },
+    "104": {
+      "name": "Left RI",
+      "color": [
+        110,
+        50,
+        237
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 104"
+    },
+    "105": {
+      "name": "Left PFcm",
+      "color": [
+        227,
+        148,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 105"
+    },
+    "106": {
+      "name": "Left PoI2",
+      "color": [
+        50,
+        255,
+        229
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 106"
+    },
+    "107": {
+      "name": "Left TA2",
+      "color": [
+        255,
+        50,
+        223
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 107"
+    },
+    "108": {
+      "name": "Left FOP4",
+      "color": [
+        148,
+        248,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 108"
+    },
+    "109": {
+      "name": "Left MI",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 109"
+    },
+    "110": {
+      "name": "Left Pir",
+      "color": [
+        255,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 110"
+    },
+    "111": {
+      "name": "Left AVI",
+      "color": [
+        50,
+        227,
+        70
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 111"
+    },
+    "112": {
+      "name": "Left AAIC",
+      "color": [
+        159,
+        50,
+        242
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 112"
+    },
+    "113": {
+      "name": "Left FOP1",
+      "color": [
+        236,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 113"
+    },
+    "114": {
+      "name": "Left FOP3",
+      "color": [
+        50,
+        178,
+        244
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 114"
+    },
+    "115": {
+      "name": "Left FOP2",
+      "color": [
+        255,
+        50,
+        124
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 115"
+    },
+    "116": {
+      "name": "Left PFt",
+      "color": [
+        50,
+        241,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 116"
+    },
+    "117": {
+      "name": "Left AIP",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 117"
+    },
+    "118": {
+      "name": "Left EC",
+      "color": [
+        249,
+        86,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 118"
+    },
+    "119": {
+      "name": "Left PreS",
+      "color": [
+        50,
+        228,
+        206
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 119"
+    },
+    "120": {
+      "name": "Left H",
+      "color": [
+        255,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 120"
+    },
+    "121": {
+      "name": "Left ProS",
+      "color": [
+        155,
+        248,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 121"
+    },
+    "122": {
+      "name": "Left PeEc",
+      "color": [
+        50,
+        104,
+        245
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 122"
+    },
+    "123": {
+      "name": "Left STGa",
+      "color": [
+        248,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 123"
+    },
+    "124": {
+      "name": "Left PBelt",
+      "color": [
+        50,
+        255,
+        51
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 124"
+    },
+    "125": {
+      "name": "Left A5",
+      "color": [
+        96,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 125"
+    },
+    "126": {
+      "name": "Left PHA1",
+      "color": [
+        233,
+        167,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 126"
+    },
+    "127": {
+      "name": "Left PHA3",
+      "color": [
+        50,
+        222,
+        226
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 127"
+    },
+    "128": {
+      "name": "Left STSda",
+      "color": [
+        255,
+        50,
+        153
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 128"
+    },
+    "129": {
+      "name": "Left STSdp",
+      "color": [
+        71,
+        252,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 129"
+    },
+    "130": {
+      "name": "Left STSvp",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 130"
+    },
+    "131": {
+      "name": "Left TGd",
+      "color": [
+        242,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 131"
+    },
+    "133": {
+      "name": "Left TE1p",
+      "color": [
+        187,
+        50,
+        231
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 133"
+    },
+    "134": {
+      "name": "Left TE2a",
+      "color": [
+        214,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 134"
+    },
+    "135": {
+      "name": "Left TF",
+      "color": [
+        50,
+        157,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 135"
+    },
+    "136": {
+      "name": "Left TE2p",
+      "color": [
+        255,
+        50,
+        100
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 136"
+    },
+    "137": {
+      "name": "Left PHT",
+      "color": [
+        50,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 137"
+    },
+    "138": {
+      "name": "Left PH",
+      "color": [
+        75,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 138"
+    },
+    "139": {
+      "name": "Left TPOJ1",
+      "color": [
+        255,
+        123,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 139"
+    },
+    "140": {
+      "name": "Left TPOJ2",
+      "color": [
+        50,
+        255,
+        234
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 140"
+    },
+    "141": {
+      "name": "Left TPOJ3",
+      "color": [
+        238,
+        50,
+        247
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 141"
+    },
+    "142": {
+      "name": "Left DVT",
+      "color": [
+        129,
+        230,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 142"
+    },
+    "143": {
+      "name": "Left PGp",
+      "color": [
+        50,
+        85,
+        242
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 143"
+    },
+    "144": {
+      "name": "Left IP2",
+      "color": [
+        255,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 144"
+    },
+    "145": {
+      "name": "Left IP1",
+      "color": [
+        50,
+        255,
+        81
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 145"
+    },
+    "146": {
+      "name": "Left IP0",
+      "color": [
+        165,
+        50,
+        240
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 146"
+    },
+    "147": {
+      "name": "Left PFop",
+      "color": [
+        255,
+        229,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 147"
+    },
+    "148": {
+      "name": "Left PF",
+      "color": [
+        50,
+        208,
+        225
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 148"
+    },
+    "149": {
+      "name": "Left PFm",
+      "color": [
+        255,
+        50,
+        116
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 149"
+    },
+    "150": {
+      "name": "Left PGi",
+      "color": [
+        50,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 150"
+    },
+    "151": {
+      "name": "Left PGs",
+      "color": [
+        50,
+        50,
+        226
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 151"
+    },
+    "152": {
+      "name": "Left V6A",
+      "color": [
+        255,
+        81,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 152"
+    },
+    "153": {
+      "name": "Left VMV1",
+      "color": [
+        50,
+        252,
+        161
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 153"
+    },
+    "154": {
+      "name": "Left VMV3",
+      "color": [
+        255,
+        50,
+        225
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 154"
+    },
+    "155": {
+      "name": "Left PHA2",
+      "color": [
+        214,
+        228,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 155"
+    },
+    "156": {
+      "name": "Left V4t",
+      "color": [
+        50,
+        104,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 156"
+    },
+    "157": {
+      "name": "Left FST",
+      "color": [
+        255,
+        50,
+        66
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 157"
+    },
+    "158": {
+      "name": "Left V3CD",
+      "color": [
+        50,
+        234,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 158"
+    },
+    "159": {
+      "name": "Left LO3",
+      "color": [
+        104,
+        50,
+        241
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 159"
+    },
+    "160": {
+      "name": "Left VMV2",
+      "color": [
+        255,
+        195,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 160"
+    },
+    "161": {
+      "name": "Left 31pd",
+      "color": [
+        50,
+        228,
+        235
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 161"
+    },
+    "162": {
+      "name": "Left 31a",
+      "color": [
+        235,
+        50,
+        165
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 162"
+    },
+    "163": {
+      "name": "Left VVC",
+      "color": [
+        123,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 163"
+    },
+    "164": {
+      "name": "Left 25",
+      "color": [
+        50,
+        50,
+        246
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 164"
+    },
+    "165": {
+      "name": "Left s32",
+      "color": [
+        228,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 165"
+    },
+    "166": {
+      "name": "Left pOFC",
+      "color": [
+        50,
+        255,
+        83
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 166"
+    },
+    "167": {
+      "name": "Left PoI1",
+      "color": [
+        164,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 167"
+    },
+    "168": {
+      "name": "Left Ig",
+      "color": [
+        255,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 168"
+    },
+    "169": {
+      "name": "Left FOP5",
+      "color": [
+        50,
+        189,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 169"
+    },
+    "170": {
+      "name": "Left p10p",
+      "color": [
+        255,
+        50,
+        84
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 170"
+    },
+    "171": {
+      "name": "Left p47r",
+      "color": [
+        50,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 171"
+    },
+    "172": {
+      "name": "Left TGv",
+      "color": [
+        59,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 172"
+    },
+    "173": {
+      "name": "Left MBelt",
+      "color": [
+        255,
+        101,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 173"
+    },
+    "174": {
+      "name": "Left LBelt",
+      "color": [
+        50,
+        255,
+        182
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 174"
+    },
+    "175": {
+      "name": "Left A4",
+      "color": [
+        255,
+        50,
+        254
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 175"
+    },
+    "176": {
+      "name": "Left STSva",
+      "color": [
+        169,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 176"
+    },
+    "177": {
+      "name": "Left TE1m",
+      "color": [
+        50,
+        77,
+        243
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 177"
+    },
+    "178": {
+      "name": "Left PI",
+      "color": [
+        250,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 178"
+    },
+    "179": {
+      "name": "Left a32pr",
+      "color": [
+        50,
+        232,
+        66
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 179"
+    },
+    "180": {
+      "name": "Left p24",
+      "color": [
+        139,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 180"
+    },
+    "181": {
+      "name": "Region_181",
+      "color": [
+        255,
+        196,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 181"
+    },
+    "182": {
+      "name": "Region_182",
+      "color": [
+        50,
+        220,
+        232
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 182"
+    },
+    "183": {
+      "name": "Region_183",
+      "color": [
+        255,
+        50,
+        170
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 183"
+    },
+    "184": {
+      "name": "Region_184",
+      "color": [
+        91,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 184"
+    },
+    "185": {
+      "name": "Region_185",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 185"
+    },
+    "186": {
+      "name": "Region_186",
+      "color": [
+        254,
+        66,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 186"
+    },
+    "187": {
+      "name": "Region_187",
+      "color": [
+        50,
+        254,
+        159
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 187"
+    },
+    "188": {
+      "name": "Region_188",
+      "color": [
+        216,
+        50,
+        234
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 188"
+    },
+    "189": {
+      "name": "Region_189",
+      "color": [
+        210,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 189"
+    },
+    "190": {
+      "name": "Region_190",
+      "color": [
+        50,
+        163,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 190"
+    },
+    "191": {
+      "name": "Region_191",
+      "color": [
+        255,
+        50,
+        74
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 191"
+    },
+    "192": {
+      "name": "Region_192",
+      "color": [
+        50,
+        234,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 192"
+    },
+    "193": {
+      "name": "Region_193",
+      "color": [
+        86,
+        50,
+        246
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 193"
+    },
+    "194": {
+      "name": "Region_194",
+      "color": [
+        250,
+        136,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 194"
+    },
+    "195": {
+      "name": "Region_195",
+      "color": [
+        50,
+        248,
+        209
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 195"
+    },
+    "196": {
+      "name": "Region_196",
+      "color": [
+        255,
+        50,
+        189
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 196"
+    },
+    "197": {
+      "name": "Region_197",
+      "color": [
+        144,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 197"
+    },
+    "198": {
+      "name": "Region_198",
+      "color": [
+        50,
+        75,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 198"
+    },
+    "199": {
+      "name": "Region_199",
+      "color": [
+        231,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 199"
+    },
+    "200": {
+      "name": "Region_200",
+      "color": [
+        50,
+        255,
+        79
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 200"
+    },
+    "201": {
+      "name": "Region_201",
+      "color": [
+        173,
+        50,
+        244
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 201"
+    },
+    "202": {
+      "name": "Region_202",
+      "color": [
+        247,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 202"
+    },
+    "203": {
+      "name": "Region_203",
+      "color": [
+        50,
+        165,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 203"
+    },
+    "204": {
+      "name": "Region_204",
+      "color": [
+        255,
+        50,
+        117
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 204"
+    },
+    "205": {
+      "name": "Region_205",
+      "color": [
+        50,
+        253,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 205"
+    },
+    "206": {
+      "name": "Region_206",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 206"
+    },
+    "207": {
+      "name": "Region_207",
+      "color": [
+        240,
+        117,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 207"
+    },
+    "208": {
+      "name": "Region_208",
+      "color": [
+        50,
+        255,
+        186
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 208"
+    },
+    "209": {
+      "name": "Region_209",
+      "color": [
+        255,
+        50,
+        233
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 209"
+    },
+    "210": {
+      "name": "Region_210",
+      "color": [
+        187,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 210"
+    },
+    "211": {
+      "name": "Region_211",
+      "color": [
+        50,
+        109,
+        228
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 211"
+    },
+    "212": {
+      "name": "Region_212",
+      "color": [
+        234,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 212"
+    },
+    "213": {
+      "name": "Region_213",
+      "color": [
+        50,
+        248,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 213"
+    },
+    "214": {
+      "name": "Region_214",
+      "color": [
+        86,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 214"
+    },
+    "215": {
+      "name": "Region_215",
+      "color": [
+        236,
+        179,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 215"
+    },
+    "216": {
+      "name": "Region_216",
+      "color": [
+        50,
+        255,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 216"
+    },
+    "217": {
+      "name": "Region_217",
+      "color": [
+        255,
+        50,
+        162
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 217"
+    },
+    "218": {
+      "name": "Region_218",
+      "color": [
+        76,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 218"
+    },
+    "219": {
+      "name": "Region_219",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 219"
+    },
+    "220": {
+      "name": "Region_220",
+      "color": [
+        255,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 220"
+    },
+    "221": {
+      "name": "Region_221",
+      "color": [
+        50,
+        255,
+        132
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 221"
+    },
+    "222": {
+      "name": "Region_222",
+      "color": [
+        209,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 222"
+    },
+    "223": {
+      "name": "Region_223",
+      "color": [
+        210,
+        251,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 223"
+    },
+    "224": {
+      "name": "Region_224",
+      "color": [
+        50,
+        162,
+        236
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 224"
+    },
+    "225": {
+      "name": "Region_225",
+      "color": [
+        255,
+        50,
+        73
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 225"
+    },
+    "226": {
+      "name": "Region_226",
+      "color": [
+        50,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 226"
+    },
+    "227": {
+      "name": "Region_227",
+      "color": [
+        59,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 227"
+    },
+    "228": {
+      "name": "Region_228",
+      "color": [
+        245,
+        139,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 228"
+    },
+    "229": {
+      "name": "Region_229",
+      "color": [
+        50,
+        255,
+        180
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 229"
+    },
+    "230": {
+      "name": "Region_230",
+      "color": [
+        255,
+        50,
+        236
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 230"
+    },
+    "231": {
+      "name": "Region_231",
+      "color": [
+        134,
+        249,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 231"
+    },
+    "232": {
+      "name": "Region_232",
+      "color": [
+        50,
+        100,
+        232
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 232"
+    },
+    "233": {
+      "name": "Region_233",
+      "color": [
+        255,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 233"
+    },
+    "234": {
+      "name": "Region_234",
+      "color": [
+        50,
+        255,
+        95
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 234"
+    },
+    "235": {
+      "name": "Region_235",
+      "color": [
+        141,
+        50,
+        226
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 235"
+    },
+    "236": {
+      "name": "Region_236",
+      "color": [
+        255,
+        210,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 236"
+    },
+    "237": {
+      "name": "Region_237",
+      "color": [
+        50,
+        227,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 237"
+    },
+    "238": {
+      "name": "Region_238",
+      "color": [
+        243,
+        50,
+        125
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 238"
+    },
+    "239": {
+      "name": "Region_239",
+      "color": [
+        67,
+        246,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 239"
+    },
+    "240": {
+      "name": "Region_240",
+      "color": [
+        50,
+        50,
+        229
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 240"
+    },
+    "241": {
+      "name": "Region_241",
+      "color": [
+        234,
+        82,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 241"
+    },
+    "242": {
+      "name": "Region_242",
+      "color": [
+        50,
+        255,
+        163
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 242"
+    },
+    "243": {
+      "name": "Region_243",
+      "color": [
+        223,
+        50,
+        254
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 243"
+    },
+    "244": {
+      "name": "Region_244",
+      "color": [
+        179,
+        232,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 244"
+    },
+    "245": {
+      "name": "Region_245",
+      "color": [
+        50,
+        129,
+        241
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 245"
+    },
+    "246": {
+      "name": "Region_246",
+      "color": [
+        255,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 246"
+    },
+    "247": {
+      "name": "Region_247",
+      "color": [
+        50,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 247"
+    },
+    "248": {
+      "name": "Region_248",
+      "color": [
+        81,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 248"
+    },
+    "249": {
+      "name": "Region_249",
+      "color": [
+        255,
+        164,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 249"
+    },
+    "250": {
+      "name": "Region_250",
+      "color": [
+        50,
+        229,
+        218
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 250"
+    },
+    "251": {
+      "name": "Region_251",
+      "color": [
+        255,
+        50,
+        172
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 251"
+    },
+    "252": {
+      "name": "Region_252",
+      "color": [
+        107,
+        231,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 252"
+    },
+    "253": {
+      "name": "Region_253",
+      "color": [
+        50,
+        55,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 253"
+    },
+    "254": {
+      "name": "Region_254",
+      "color": [
+        227,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 254"
+    },
+    "255": {
+      "name": "Region_255",
+      "color": [
+        50,
+        255,
+        92
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 255"
+    },
+    "256": {
+      "name": "Region_256",
+      "color": [
+        183,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 256"
+    },
+    "257": {
+      "name": "Region_257",
+      "color": [
+        239,
+        232,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 257"
+    },
+    "258": {
+      "name": "Region_258",
+      "color": [
+        50,
+        167,
+        238
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 258"
+    },
+    "259": {
+      "name": "Region_259",
+      "color": [
+        238,
+        50,
+        85
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 259"
+    },
+    "260": {
+      "name": "Region_260",
+      "color": [
+        50,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 260"
+    },
+    "261": {
+      "name": "Region_261",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 261"
+    },
+    "262": {
+      "name": "Region_262",
+      "color": [
+        254,
+        114,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 262"
+    },
+    "263": {
+      "name": "Region_263",
+      "color": [
+        50,
+        248,
+        203
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 263"
+    },
+    "264": {
+      "name": "Region_264",
+      "color": [
+        255,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 264"
+    },
+    "265": {
+      "name": "Region_265",
+      "color": [
+        175,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 265"
+    },
+    "266": {
+      "name": "Region_266",
+      "color": [
+        50,
+        84,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 266"
+    },
+    "267": {
+      "name": "Region_267",
+      "color": [
+        228,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 267"
+    },
+    "268": {
+      "name": "Region_268",
+      "color": [
+        50,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 268"
+    },
+    "269": {
+      "name": "Region_269",
+      "color": [
+        134,
+        50,
+        242
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 269"
+    },
+    "270": {
+      "name": "Region_270",
+      "color": [
+        255,
+        212,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 270"
+    },
+    "271": {
+      "name": "Region_271",
+      "color": [
+        50,
+        207,
+        239
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 271"
+    },
+    "272": {
+      "name": "Region_272",
+      "color": [
+        246,
+        50,
+        171
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 272"
+    },
+    "273": {
+      "name": "Region_273",
+      "color": [
+        66,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 273"
+    },
+    "274": {
+      "name": "Region_274",
+      "color": [
+        50,
+        50,
+        233
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 274"
+    },
+    "275": {
+      "name": "Region_275",
+      "color": [
+        243,
+        82,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 275"
+    },
+    "276": {
+      "name": "Region_276",
+      "color": [
+        50,
+        255,
+        122
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 276"
+    },
+    "277": {
+      "name": "Region_277",
+      "color": [
+        189,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 277"
+    },
+    "278": {
+      "name": "Region_278",
+      "color": [
+        205,
+        241,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 278"
+    },
+    "279": {
+      "name": "Region_279",
+      "color": [
+        50,
+        155,
+        226
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 279"
+    },
+    "280": {
+      "name": "Region_280",
+      "color": [
+        237,
+        50,
+        62
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 280"
+    },
+    "281": {
+      "name": "Region_281",
+      "color": [
+        50,
+        242,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 281"
+    },
+    "282": {
+      "name": "Region_282",
+      "color": [
+        98,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 282"
+    },
+    "283": {
+      "name": "Region_283",
+      "color": [
+        225,
+        142,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 283"
+    },
+    "284": {
+      "name": "Region_284",
+      "color": [
+        50,
+        255,
+        227
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 284"
+    },
+    "285": {
+      "name": "Region_285",
+      "color": [
+        255,
+        50,
+        215
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 285"
+    },
+    "286": {
+      "name": "Region_286",
+      "color": [
+        122,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 286"
+    },
+    "287": {
+      "name": "Region_287",
+      "color": [
+        50,
+        65,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 287"
+    },
+    "288": {
+      "name": "Region_288",
+      "color": [
+        238,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 288"
+    },
+    "289": {
+      "name": "Region_289",
+      "color": [
+        50,
+        226,
+        113
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 289"
+    },
+    "290": {
+      "name": "Region_290",
+      "color": [
+        163,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 290"
+    },
+    "291": {
+      "name": "Region_291",
+      "color": [
+        228,
+        241,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 291"
+    },
+    "292": {
+      "name": "Region_292",
+      "color": [
+        50,
+        217,
+        250
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 292"
+    },
+    "293": {
+      "name": "Region_293",
+      "color": [
+        241,
+        50,
+        152
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 293"
+    },
+    "294": {
+      "name": "Region_294",
+      "color": [
+        82,
+        254,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 294"
+    },
+    "295": {
+      "name": "Region_295",
+      "color": [
+        50,
+        50,
+        247
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 295"
+    },
+    "296": {
+      "name": "Region_296",
+      "color": [
+        255,
+        76,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 296"
+    },
+    "297": {
+      "name": "Region_297",
+      "color": [
+        50,
+        255,
+        185
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 297"
+    },
+    "298": {
+      "name": "Region_298",
+      "color": [
+        255,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 298"
+    },
+    "299": {
+      "name": "Region_299",
+      "color": [
+        210,
+        238,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 299"
+    },
+    "300": {
+      "name": "Region_300",
+      "color": [
+        50,
+        138,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 300"
+    },
+    "301": {
+      "name": "Region_301",
+      "color": [
+        255,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 301"
+    },
+    "302": {
+      "name": "Region_302",
+      "color": [
+        50,
+        242,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 302"
+    },
+    "303": {
+      "name": "Region_303",
+      "color": [
+        107,
+        50,
+        251
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 303"
+    },
+    "304": {
+      "name": "Region_304",
+      "color": [
+        255,
+        164,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 304"
+    },
+    "305": {
+      "name": "Region_305",
+      "color": [
+        50,
+        255,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 305"
+    },
+    "306": {
+      "name": "Region_306",
+      "color": [
+        255,
+        50,
+        177
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 306"
+    },
+    "307": {
+      "name": "Region_307",
+      "color": [
+        90,
+        241,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 307"
+    },
+    "308": {
+      "name": "Region_308",
+      "color": [
+        50,
+        61,
+        233
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 308"
+    },
+    "309": {
+      "name": "Region_309",
+      "color": [
+        255,
+        59,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 309"
+    },
+    "310": {
+      "name": "Region_310",
+      "color": [
+        50,
+        255,
+        109
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 310"
+    },
+    "311": {
+      "name": "Region_311",
+      "color": [
+        170,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 311"
+    },
+    "312": {
+      "name": "Region_312",
+      "color": [
+        249,
+        249,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 312"
+    },
+    "313": {
+      "name": "Region_313",
+      "color": [
+        50,
+        191,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 313"
+    },
+    "314": {
+      "name": "Region_314",
+      "color": [
+        255,
+        50,
+        124
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 314"
+    },
+    "315": {
+      "name": "Region_315",
+      "color": [
+        50,
+        229,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 315"
+    },
+    "316": {
+      "name": "Region_316",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 316"
+    },
+    "317": {
+      "name": "Region_317",
+      "color": [
+        246,
+        153,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 317"
+    },
+    "318": {
+      "name": "Region_318",
+      "color": [
+        50,
+        255,
+        191
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 318"
+    },
+    "319": {
+      "name": "Region_319",
+      "color": [
+        242,
+        50,
+        226
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 319"
+    },
+    "320": {
+      "name": "Region_320",
+      "color": [
+        131,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 320"
+    },
+    "321": {
+      "name": "Region_321",
+      "color": [
+        50,
+        92,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 321"
+    },
+    "322": {
+      "name": "Region_322",
+      "color": [
+        255,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 322"
+    },
+    "323": {
+      "name": "Region_323",
+      "color": [
+        50,
+        255,
+        67
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 323"
+    },
+    "324": {
+      "name": "Region_324",
+      "color": [
+        111,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 324"
+    },
+    "325": {
+      "name": "Region_325",
+      "color": [
+        255,
+        236,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 325"
+    },
+    "326": {
+      "name": "Region_326",
+      "color": [
+        50,
+        210,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 326"
+    },
+    "327": {
+      "name": "Region_327",
+      "color": [
+        255,
+        50,
+        154
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 327"
+    },
+    "328": {
+      "name": "Region_328",
+      "color": [
+        80,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 328"
+    },
+    "329": {
+      "name": "Region_329",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 329"
+    },
+    "330": {
+      "name": "Region_330",
+      "color": [
+        241,
+        89,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 330"
+    },
+    "331": {
+      "name": "Region_331",
+      "color": [
+        50,
+        236,
+        161
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 331"
+    },
+    "332": {
+      "name": "Region_332",
+      "color": [
+        236,
+        50,
+        250
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 332"
+    },
+    "333": {
+      "name": "Region_333",
+      "color": [
+        215,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 333"
+    },
+    "334": {
+      "name": "Region_334",
+      "color": [
+        50,
+        156,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 334"
+    },
+    "335": {
+      "name": "Region_335",
+      "color": [
+        243,
+        50,
+        79
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 335"
+    },
+    "336": {
+      "name": "Region_336",
+      "color": [
+        50,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 336"
+    },
+    "337": {
+      "name": "Region_337",
+      "color": [
+        100,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 337"
+    },
+    "338": {
+      "name": "Region_338",
+      "color": [
+        231,
+        185,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 338"
+    },
+    "339": {
+      "name": "Region_339",
+      "color": [
+        50,
+        242,
+        217
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 339"
+    },
+    "340": {
+      "name": "Region_340",
+      "color": [
+        255,
+        50,
+        183
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 340"
+    },
+    "341": {
+      "name": "Region_341",
+      "color": [
+        104,
+        230,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 341"
+    },
+    "342": {
+      "name": "Region_342",
+      "color": [
+        50,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 342"
+    },
+    "343": {
+      "name": "Region_343",
+      "color": [
+        233,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 343"
+    },
+    "344": {
+      "name": "Region_344",
+      "color": [
+        50,
+        255,
+        100
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 344"
+    },
+    "345": {
+      "name": "Region_345",
+      "color": [
+        141,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 345"
+    },
+    "346": {
+      "name": "Region_346",
+      "color": [
+        255,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 346"
+    },
+    "347": {
+      "name": "Region_347",
+      "color": [
+        50,
+        175,
+        234
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 347"
+    },
+    "348": {
+      "name": "Region_348",
+      "color": [
+        253,
+        50,
+        127
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 348"
+    },
+    "349": {
+      "name": "Region_349",
+      "color": [
+        58,
+        255,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 349"
+    },
+    "350": {
+      "name": "Region_350",
+      "color": [
+        50,
+        50,
+        249
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 350"
+    },
+    "351": {
+      "name": "Region_351",
+      "color": [
+        240,
+        110,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 351"
+    },
+    "352": {
+      "name": "Region_352",
+      "color": [
+        50,
+        255,
+        171
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 352"
+    },
+    "353": {
+      "name": "Region_353",
+      "color": [
+        255,
+        50,
+        224
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 353"
+    },
+    "354": {
+      "name": "Region_354",
+      "color": [
+        180,
+        228,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 354"
+    },
+    "355": {
+      "name": "Region_355",
+      "color": [
+        50,
+        128,
+        226
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 355"
+    },
+    "356": {
+      "name": "Region_356",
+      "color": [
+        238,
+        50,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 356"
+    },
+    "357": {
+      "name": "Region_357",
+      "color": [
+        50,
+        234,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 357"
+    },
+    "358": {
+      "name": "Region_358",
+      "color": [
+        108,
+        50,
+        255
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 358"
+    },
+    "359": {
+      "name": "Region_359",
+      "color": [
+        255,
+        203,
+        50
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 359"
+    },
+    "360": {
+      "name": "Region_360",
+      "color": [
+        50,
+        231,
+        229
+      ],
+      "description": "Glasser HCP-MMP1.0 Region 360"
+    }
+  }
+}

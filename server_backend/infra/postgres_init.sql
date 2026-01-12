@@ -1,0 +1,3 @@
+-- Init script for Postgres
+-- Often not needed if using POSTGRES_DB env var, but good for custom setup
+-- CREATE DATABASE neurosync_db; (handled by env var)

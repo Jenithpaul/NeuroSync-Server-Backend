@@ -1,0 +1,4 @@
+name: mri_pipeline
+stages:
+  - MRI_EXTRACTION
+  #- SKULL_STRIPPING

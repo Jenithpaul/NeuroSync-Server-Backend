@@ -1,0 +1,139 @@
+version: "3.8"
+
+services:
+  # --- INFRASTRUCTURE ---
+  postgres:
+    image: postgres:15-alpine
+    restart: always
+    ports:
+      - "5435:5432"
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-neurosync_db}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./postgres_init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    restart: always
+    ports:
+      - "6385:6379"
+    volumes:
+      - ./redis.conf:/usr/local/etc/redis/redis.conf
+    command: redis-server /usr/local/etc/redis/redis.conf
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # --- BACKEND ---
+  api:
+    build:
+      context: ..
+      dockerfile: api/Dockerfile
+    container_name: neurosync-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    environment:
+      - POSTGRES_HOST=postgres
+      - REDIS_HOST=redis
+      - MINIO_HOST=minio
+    volumes:
+      - ../api:/app/api
+      - ../config:/app/config
+      - ../modules:/app/modules
+      - ../assets:/app/assets
+      - ../orchestration:/app/orchestration # For shared logic if needed, strictly api shouldn't need logic
+    # API handles requests, strictly control plane
+
+  orchestrator:
+    build:
+      context: ..
+      dockerfile: orchestration/Dockerfile
+    container_name: neurosync-orchestrator
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      - POSTGRES_HOST=postgres
+      - REDIS_HOST=redis
+    volumes:
+      - ../orchestration:/app/orchestration
+      - ../config:/app/config
+
+  # --- WORKERS ---
+  cpu_worker:
+    build:
+      context: ..
+      dockerfile: workers/cpu_worker/Dockerfile
+    depends_on:
+      redis:
+        condition: service_healthy
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock # Needs to spawn containers
+      # Mount external datasets to worker so it can pass bind mounts to children
+      - ${DATASET_PATH:-../../..}:/host_repo # Access to host repo for mounting, simplified
+      # Mount modules for live code updates (ESSENTIAL for development)
+      - ../modules:/app/modules
+    environment:
+      - REDIS_HOST=redis
+      - WORKER_TYPE=CPU
+
+  # gpu_worker:
+  #   build:
+  #     context: ..
+  #     dockerfile: workers/gpu_worker/Dockerfile
+  #   depends_on:
+  #     redis:
+  #       condition: service_healthy
+  #   deploy:
+  #     resources:
+  #       reservations:
+  #         devices:
+  #           - driver: nvidia
+  #             count: 1
+  #             capabilities: [gpu]
+  #   volumes:
+  #     - /var/run/docker.sock:/var/run/docker.sock
+  #   environment:
+  #     - REDIS_HOST=redis
+  #     - WORKER_TYPE=GPU
+
+  minio:
+    image: minio/minio
+    restart: always
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-minioadmin}
+    command: server /data --console-address ":9001"
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+
+volumes:
+  postgres_data:
+  minio_data:
